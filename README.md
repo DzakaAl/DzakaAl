@@ -10,18 +10,13 @@
 </picture>
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cnodejs&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cnodejs&theme=light" height="56" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cnodejs%2Cphp%2Claravel%2Cpy&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cnodejs%2Cphp%2Claravel%2Cpy&theme=light" height="56" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS, Node.js, PHP, Laravel, Python"/>
 </picture>
 <br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Claravel%2Cpy%2Ctensorflow%2Cmysql%2Cfirebase&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=php%2Claravel%2Cpy%2Ctensorflow%2Cmysql%2Cfirebase&theme=light" height="56" alt="PHP, Laravel, Python, TensorFlow, MySQL, Firebase"/>
-</picture>
-<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase%2Cgcp%2Cgit%2Cgithub%2Cfigma&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=supabase%2Cgcp%2Cgit%2Cgithub%2Cfigma&theme=light" height="56" alt="Supabase, Google Cloud, Git, GitHub, Figma"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow%2Cmysql%2Cfirebase%2Csupabase%2Cgcp%2Cgit%2Cgithub%2Cfigma&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow%2Cmysql%2Cfirebase%2Csupabase%2Cgcp%2Cgit%2Cgithub%2Cfigma&theme=light" height="56" alt="TensorFlow, MySQL, Firebase, Supabase, Google Cloud, Git, GitHub, Figma"/>
 </picture>
 </p>
 <!-- 02 · Find Me -->
@@ -29,10 +24,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-connect-dark.svg"/>
   <img src="./assets/sec-connect-light.svg" alt="Find Me" width="100%"/>
 </picture>
-<a href="https://www.linkedin.com/in/m-dzaka-al-fikri-7bba421a4/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark"/><img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="40" alt="LinkedIn"/></picture></a>
-<a href="https://discordapp.com/users/665819147334057997"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=discord&theme=dark"/><img src="https://skillicons.dev/icons?i=discord&theme=light" height="40" alt="Discord"/></picture></a>
-<a href="https://instagram.com/moredzl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=instagram&theme=dark"/><img src="https://skillicons.dev/icons?i=instagram&theme=light" height="40" alt="Instagram"/></picture></a>
-<a href="mailto:dzakaal10@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark"/><img src="https://skillicons.dev/icons?i=gmail&theme=light" height="40" alt="Gmail"/></picture></a>
+<a href="https://www.linkedin.com/in/m-dzaka-al-fikri-7bba421a4/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark"/><img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="56" alt="LinkedIn"/></picture></a>
+<a href="https://discordapp.com/users/665819147334057997"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=discord&theme=dark"/><img src="https://skillicons.dev/icons?i=discord&theme=light" height="56" alt="Discord"/></picture></a>
+<a href="https://instagram.com/moredzl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=instagram&theme=dark"/><img src="https://skillicons.dev/icons?i=instagram&theme=light" height="56" alt="Instagram"/></picture></a>
+<a href="mailto:dzakaal10@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gmail&theme=dark"/><img src="https://skillicons.dev/icons?i=gmail&theme=light" height="56" alt="Gmail"/></picture></a>
 <!-- 03 · Activity -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg"/>
