@@ -8,10 +8,22 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg"/>
   <img src="./assets/sec-stack-light.svg" alt="Tech Stack" width="100%"/>
 </picture>
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Creact%2Cnextjs%2Cnodejs%2Ctailwind%2Cphp%2Claravel%2Cpy%2Ctensorflow%2Cmysql%2Cmongodb%2Cgcp%2Cfigma%2Cgit&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=js%2Cts%2Creact%2Cnextjs%2Cnodejs%2Ctailwind%2Cphp%2Claravel%2Cpy%2Ctensorflow%2Cmysql%2Cmongodb%2Cgcp%2Cfigma%2Cgit&theme=light" height="56" alt="JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, PHP, Laravel, Python, TensorFlow, MySQL, MongoDB, GCP, Figma, Git"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cnodejs&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cjs%2Ctailwind%2Cnodejs&theme=light" height="56" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js"/>
 </picture>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Claravel%2Cpy%2Ctensorflow%2Cmysql%2Cfirebase&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=php%2Claravel%2Cpy%2Ctensorflow%2Cmysql%2Cfirebase&theme=light" height="56" alt="PHP, Laravel, Python, TensorFlow, MySQL, Firebase"/>
+</picture>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase%2Cgcp%2Cgit%2Cgithub%2Cfigma&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=supabase%2Cgcp%2Cgit%2Cgithub%2Cfigma&theme=light" height="56" alt="Supabase, Google Cloud, Git, GitHub, Figma"/>
+</picture>
+</p>
 <!-- 02 · Find Me -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-connect-dark.svg"/>
